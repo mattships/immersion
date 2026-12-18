@@ -1,0 +1,60 @@
+/* Immersion's site: one plain dark page and its privacy policy. System fonts only: nothing is
+   loaded from anywhere else. */
+:root {
+  color-scheme: dark;
+  --bg: #0b0c10;
+  --text: #ececf1;
+  --muted: #9a9ba6;
+  --faint: #5f606b;
+  --rule: #1f2027;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+main { flex: 1; }
+
+/* Home */
+.hero { max-width: 1040px; margin: 0 auto; padding: 88px 24px 40px; text-align: center; }
+.hero .icon { width: 128px; height: 128px; display: block; margin: 0 auto; }
+.hero h1 { margin: 18px 0 6px; font-size: 40px; font-weight: 600; letter-spacing: -0.02em; }
+.hero .tagline { margin: 0; font-size: 19px; color: var(--muted); }
+.hero .badge { display: inline-block; margin-top: 30px; }
+.hero .badge img { display: block; height: 44px; width: auto; }
+.hero .maker { margin: 18px 0 0; font-size: 14px; color: var(--faint); }
+.shot { max-width: 1040px; margin: 0 auto; padding: 24px 24px 72px; }
+.shot img {
+  display: block; width: 100%; height: auto;
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 30px 80px rgba(0, 0, 0, 0.55);
+}
+
+/* Privacy */
+.doc { max-width: 640px; margin: 0 auto; padding: 72px 24px 56px; }
+.doc .home { font-size: 14px; color: var(--muted); text-decoration: none; }
+.doc .home:hover { color: var(--text); }
+.doc h1 { margin: 28px 0 4px; font-size: 32px; font-weight: 600; letter-spacing: -0.01em; }
+.doc .updated { margin: 0 0 32px; font-size: 14px; color: var(--faint); }
+.doc h2 { margin: 32px 0 6px; font-size: 18px; font-weight: 600; }
+.doc p, .doc li { color: #c9cad3; }
+.doc ul { padding-left: 20px; }
+.doc li { margin: 4px 0; }
+
+footer {
+  border-top: 1px solid var(--rule);
+  padding: 22px 24px 28px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--faint);
+}
+footer a { color: var(--muted); text-decoration: none; margin: 0 10px; }
+footer a:hover { color: var(--text); }
